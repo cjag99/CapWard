@@ -1,0 +1,3 @@
+[submodule "CapWard-frontend"]
+	path = CapWard-frontend
+	url = https://github.com/cjag99/CapWard-frontend.git
